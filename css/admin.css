@@ -1,0 +1,133 @@
+/* 
+    Author: sivagurunathan;
+    Theme: child vaccine remainder system;
+    version: 1.0;
+*/
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.wrapper{
+    padding: 1%;
+    width: 90%;
+    margin: 1 auto;
+}
+
+.text-center{
+    text-align: center;
+}
+
+.clearfix{
+    float: none;
+    clear: both;
+}
+
+.tbl-full{
+    width: 110%;
+}
+.tbl-30{
+    width: 30%;
+}
+
+table tr th{
+    border-bottom: 1px solid rgb(0, 0, 0);
+    padding: 1%;
+    text-align: left;
+}
+
+table tr td{
+    padding: 1%;
+}
+
+.btn-primary{
+    background-color: rgb(5, 56, 237);
+    padding: 1%;
+    color: rgb(8, 235, 209);
+    text-decoration: none;
+    font-weight: bold;
+}
+.btn-primary:hover{
+    background-color: rgb(236, 15, 191);
+}
+
+.btn-second{
+    background-color: rgb(95, 102, 6);
+    padding: 1%;
+    color: rgb(8, 235, 209);
+    text-decoration: none;
+    font-weight: bold;
+}
+.btn-second:hover{
+    background-color: rgb(26, 125, 24);
+}
+
+.btn-third{
+    background-color: rgb(252, 160, 1);
+    padding: 1%;
+    color: rgb(8, 235, 209);
+    text-decoration: none;
+    font-weight: bold;
+}
+.btn-third:hover{
+    background-color: rgb(255, 0, 0);
+}
+
+.success{
+    color: rgb(251, 7, 194);
+}
+.error{
+    color: rgb(149, 6, 6);
+}
+
+
+/* CSS for Menu */
+.menu{
+    border-bottom: 1px solid gray;
+}
+.menu ul{
+    list-style-type: none;
+}
+.menu ul li{
+    display: inline;
+    padding: 1%;
+}
+.menu ul li a{
+    text-decoration: none;
+    font-weight: bold;
+    color: rgb(119, 4, 4);
+}
+.menu ul li a:hover{
+    color: rgb(160, 9, 9);
+}
+
+/* css for main-content */
+.main-content{
+    background-color: rgb(22, 219, 219);
+    padding: 3% 0;
+}
+
+.col-4{
+    width: 18%;
+    background-color: rgb(145, 199, 246);
+    margin: 1%;
+    padding: 2%;
+    float: left;
+}
+
+
+/* CSS for Footer */
+.footer{
+    background-color: red;
+    color: wheat;
+}
+
+/* css for login */
+.login{
+    border: 2px solid grey;
+    width: 20%;
+    margin: 5% auto;
+    padding: 2%;
+}
